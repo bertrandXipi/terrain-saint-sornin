@@ -1,0 +1,47 @@
+# robots.txt — https://terrain-saint-sornin.xipirons.fr/
+# Accès ouvert aux moteurs de recherche traditionnels et aux moteurs de recherche / agents IA.
+# Contexte structuré pour agents IA : https://terrain-saint-sornin.xipirons.fr/llms.txt
+
+# Moteurs de recherche traditionnels
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# Recherche IA & récupération temps réel (ChatGPT Search, Perplexity, Claude, Gemini)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Règle par défaut (couvre tous les autres moteurs et API de recherche agentiques)
+User-agent: *
+Allow: /
+
+Sitemap: https://terrain-saint-sornin.xipirons.fr/sitemap.xml

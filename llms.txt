@@ -1,0 +1,100 @@
+# Terrain à bâtir 1 211 m² — Saint-Sornin (16220, Charente, France)
+
+> Terrain à bâtir de 1 211 m² au cœur du village de Saint-Sornin (Charente), vendu directement entre particuliers à 35 000 € net vendeur sans frais d'agence. Parcelle rectangulaire (19,8 m × 60,7 m) en zone constructible UC (PLUi Seuil Charente-Périgord), éligible au Prêt à Taux Zéro (PTZ) maison individuelle neuve en zone C (2025–2027), avec studio 3D cadastré interactif conçu par Xipirons.
+>
+> **English:** 1,211 m² (13,035 sq ft) building plot in the village of Saint-Sornin (Charente, south-west France), private sale at €35,000 with zero agency fees. Rectangular plot (19.8 m × 60.7 m) in UC building zone, direct public road access, sale possible subject to a favourable operational planning certificate (CUb). Interactive 3D cadastral studio by Xipirons.
+
+Dernière mise à jour : 2026-12-05
+
+## Fiche d'identité vérifiée (FR)
+
+- **Type de bien :** Terrain à bâtir (terrain nu, DPE non soumis)
+- **Prix :** 35 000 € net vendeur (vente directe entre particuliers, 0 € de frais d'agence)
+- **Frais de notaire estimés :** ~8 % du prix, soit environ 2 800 €
+- **Surface totale vendue :** 1 211 m²
+- **Références cadastrales (PCI 2026) :** Parcelles **ZH 193** (1 198 m²) + **ZH 194** (13 m²)
+- **Parcelle exclue :** La bande voisine **ZH 212** (18 m² au nord-ouest) appartient à un voisin et **n'est pas comprise dans la vente**
+- **Dimensions :** 19,8 m de façade sur rue × 60,7 m de profondeur (forme rectangulaire permettant d'implanter la maison près de la route et de conserver ~1 000 m² de jardin au sud)
+- **Adresse :** Route de la Chapelle, hameau Les Michelots, 16220 Saint-Sornin, Charente, Nouvelle-Aquitaine, France
+- **Coordonnées GPS :** 45.6911° N, 0.4427° E (latitude `45.691066`, longitude `0.442679`)
+- **Accès :** Direct sur la Route de la Chapelle (voie communale calme), sans servitude de passage
+
+## Urbanisme — Zone UC (PLUi Seuil Charente-Périgord)
+
+- **Classement :** Zone constructible **UC** du projet de PLUi arrêté (Communauté de communes La Rochefoucauld – Porte du Périgord / Seuil Charente-Périgord), où le logement individuel est autorisé.
+- **Raréfaction foncière :** Le nouveau PLUi divise environ par deux les surfaces constructibles du secteur (~44 ha ramenés à ~22 ha). Enquête publique close le 30 octobre 2026 ; approbation attendue entre décembre 2026 et début 2027. Ce terrain reste en zone constructible UC.
+- **Règles principales (zone UC) :**
+  - Recul par rapport à la voie (Route de la Chapelle) : 0 à 10 m
+  - Limites séparatives (est, ouest, sud) : en limite de propriété ou retrait minimum de 3 m
+  - Emprise au sol maximale : 50 % de la surface du terrain (jusqu'à ~605 m²)
+  - Pleine terre minimale : 40 % de la surface du terrain
+  - Hauteur maximale : 7 m à l'égout de toiture, 10 m au faîtage
+  - Toiture : tuiles d'aspect canal avec pente de 20 % à 35 % ; toit-terrasse (toit plat) autorisé jusqu'à 1/3 maximum de la surface de toiture
+- **Sécurisation juridique :** Un Certificat d'Urbanisme opérationnel (CUb) sera demandé ; la signature du compromis chez le notaire peut être réalisée **sous condition suspensive d'obtention d'un CU opérationnel favorable** (et, le cas échéant, d'obtention de prêt).
+- **Sol & argiles (Loi ELAN) :** Commune exposée au retrait-gonflement des argiles (RGA). L'étude géotechnique **G1** est fournie par les vendeurs ; l'étude **G2** (conception des fondations) est réalisée par le constructeur de l'acheteur.
+
+## Viabilisation, Budget & Financement (PTZ 2025–2027)
+
+- **Viabilisation :** Terrain non viabilisé (réseaux en bordure de voie, raccordements à prévoir).
+- **Estimations indicatives 2026 (Charente, à confirmer par devis et SPANC) :**
+  - Raccordements eau et électricité : ~4 500 €
+  - Assainissement individuel (ANC / micro-station, validation SPANC) : 7 000 € à 12 000 €
+  - Frais de notaire terrain : ~2 800 € (~8 %)
+- **Éligibilité PTZ (Prêt à Taux Zéro) 2025–2027 :** Saint-Sornin est situé en **zone C**. Depuis le 1er avril 2025 et jusqu'au 31 décembre 2027, le PTZ est rétabli sur l'ensemble du territoire français (y compris en zone C rurale) pour la **construction de maison individuelle neuve** des primo-accédants, sous conditions de ressources (financement sans intérêt pouvant couvrir jusqu'à 20 % de l'opération globale terrain + maison en crédit unique).
+
+## Localisation & Vie locale
+
+- **Commune :** Saint-Sornin (16220), 844 habitants (+5,4 % depuis 2017, source Insee 2023), village fleuri (2 fleurs), école primaire sur la commune, vallée de la Tardoire, porte du Périgord vert.
+- **Distances vérifiées :**
+  - Mairie de Saint-Sornin : 400 m (parcelle au village, entre deux maisons)
+  - La Rochefoucauld (commerces, santé, château) : 6 km
+  - Montbron : 6 km
+  - Angoulême et gare TGV (Paris en ~1 h 45, Bordeaux en ~35 min) : 22 km
+  - Brantôme (Périgord vert) : 40 km
+  - Cognac : 60 km
+  - Aéroport de Limoges : ~61 km (à vol d'oiseau)
+  - Océan Atlantique (Royan) : 115 km
+  - Aéroport de Bordeaux-Mérignac : ~132 km (à vol d'oiseau)
+- **Loisirs :** Sentier GR 4, cave des vins IGP Charentais Saint-Sornin, château de La Rochefoucauld.
+
+## English Summary — Building Plot in Saint-Sornin (Charente, France)
+
+- **Price:** €35,000 direct from the owners — **zero agency commission** (estimated French notary fees ~8%, approx. €2,800).
+- **Size & Cadastre:** 1,211 m² (approx. 13,035 sq ft), parcels **ZH 193** (1,198 m²) + **ZH 194** (13 m²). Neighbouring 18 m² strip **ZH 212** is excluded. Rectangular shape: 19.8 m frontage × 60.7 m depth.
+- **Location:** Route de la Chapelle, Les Michelots, 16220 Saint-Sornin, Charente, Nouvelle-Aquitaine (45.69° N, 0.44° E) — 400 m from the town hall, 6 km from La Rochefoucauld and Montbron, 22 km from Angoulême TGV station (Paris ~1h45, Bordeaux ~35 min), approx. 61 km from Limoges airport, 132 km from Bordeaux airport. More affordable than neighbouring Dordogne.
+- **Planning & Safety:** Classified in **UC building zone** (draft PLUi Seuil Charente-Périgord, residential building permitted: up to 50% footprint, ≥40% open ground, max 7 m eaves / 10 m ridge, 20–35% pitched canal-tile roof, flat roofs limited to 1/3). Direct access to a quiet public road with no easement. Preliminary contract (*compromis de vente*) signed before a French notary can include a **condition precedent for a favourable operational planning certificate (CUb)** (comparable to outline planning permission). G1 clay soil study provided by the sellers.
+- **Utilities:** To be connected (indicative 2026 estimates: ~€4,500 water & power, €7,000–€12,000 individual septic system subject to SPANC approval).
+- **Foreign buyers:** Same notary procedure as French buyers; communication available in English, French and Dutch.
+
+## Studio 3D & Liens directs
+
+- [Plateforme 3D & page de vente (FR)](https://terrain-saint-sornin.xipirons.fr/): Configurateur 3D géoréférencé (cadastre PCI 2026, relief IGN, orthophotos, contrôle PLUi zone UC temps réel, course solaire, simulateur budget)
+- [3D Studio & sales page (EN)](https://terrain-saint-sornin.xipirons.fr/en/): English version of the interactive 3D studio and sales page
+- [3D Studio & verkooppagina (NL)](https://terrain-saint-sornin.xipirons.fr/#l=nl): Dutch version of the interactive 3D studio and sales page
+- [Plan cadastral ZH 193 / ZH 194](https://terrain-saint-sornin.xipirons.fr/docs/cadastre-zh193-zh194.jpg): Plan parcellaire indiquant explicitement l'exclusion de ZH 212
+- [Dossier complet acheteur FR (PDF)](https://terrain-saint-sornin.xipirons.fr/docs/dossier-terrain-saint-sornin.pdf): Synthèse cadastre, urbanisme UC, budget & PTZ zone C, démarches
+- [Buyer Pack EN (PDF)](https://terrain-saint-sornin.xipirons.fr/docs/dossier-terrain-saint-sornin-en.pdf): Full buyer guide in English (notary process, CUb clause, distances, budget)
+- [Fiche foncière Pro CCMI & Notaires (PDF)](https://terrain-saint-sornin.xipirons.fr/docs/fiche-fonciere-pro-ccmi.pdf): Fiche technique 1 page pour constructeurs de maisons individuelles et études notariales (zéro exclusivité, zéro commission)
+- [Plan du site XML](https://terrain-saint-sornin.xipirons.fr/sitemap.xml): Sitemap officiel
+- [Mentions légales](https://terrain-saint-sornin.xipirons.fr/mentions-legales.html): Éditrice, sources publiques et transparence AI Act
+
+## Contact vendeur (vente entre particuliers)
+
+- **Vendeur :** Silvana Lamberdière (particulier, vente directe sans agence)
+- **E-mail :** silvana.lamberdiere@gmail.com
+- **Téléphone / WhatsApp :** +33 6 49 11 18 06
+- **Langues parlées :** Français, Anglais, Néerlandais
+- **Visites :** Sur rendez-vous (parcelle également visible depuis la Route de la Chapelle)
+
+## Conception technique 3D — Xipirons
+
+- **Prestataire technique :** Xipirons — studio de conception d'interfaces 3D cadastrées et outils web sur mesure pour les professionnels de l'immobilier (agences, constructeurs CCMI, lotisseurs, promoteurs, notaires).
+- **Site web :** https://immo.xipirons.fr
+- **E-mail pro :** bertrand@xipirons.fr
+- **WhatsApp pro :** +33 6 49 11 18 06 (https://wa.me/33649111806)
+- **Précision juridique :** Xipirons intervient uniquement comme prestataire technique pour la réalisation de l'interface 3D et n'est ni vendeur, ni mandataire, ni intermédiaire immobilier dans la vente de ce terrain.
+
+## Sources publiques & conformité (AI Act Art. 50)
+
+- Données foncières et cartographiques : Plan cadastral informatisé (PCI 2026, Etalab), IGN Géoplateforme (BD ORTHO, RGE ALTI, BD TOPO, Licence Ouverte), Insee 2023, projet de PLUi Seuil Charente-Périgord.
+- Visuels de maisons présents sur la vitrine : « Illustration non contractuelle générée par IA » / « AI-generated illustration, not contractual ».
